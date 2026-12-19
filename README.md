@@ -12,10 +12,10 @@ The repository is organized into the following compressed archives:
 
 | File | Description |
 |---|---|
-| `ZT-TSPC.rar` | Experimental implementation and related results of the proposed ZT-TSPC scheme. |
-| `DP-VEC.rar` | Experimental implementation and related results of the DP-VEC baseline. |
-| `TSPO-SAC.rar` | Experimental implementation and related results of the TSPO-SAC baseline. |
-| `OTEET.rar` | Experimental implementation and related results of the OTEET baseline. |
+| `ZT-TSPC.zip` | Experimental implementation and related results of the proposed ZT-TSPC scheme. |
+| `DP-VEC.zip` | Experimental implementation and related results of the DP-VEC baseline. |
+| `TSPO-SAC(LATPA).zip` | Experimental implementation and related results of the TSPO-SAC baseline. |
+| `OTEET(FTDOD).zip` | Experimental implementation and related results of the OTEET baseline. |
 | `Main Experiment.rar` | Experimental data and statistical results for the main performance evaluation. |
 | `Ablation Experiment.rar` | Experimental implementations and results for the ablation study. |
 
