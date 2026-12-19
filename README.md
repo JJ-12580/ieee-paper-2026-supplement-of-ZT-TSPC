@@ -16,8 +16,8 @@ The repository is organized into the following compressed archives:
 | `DP-VEC.zip` | Experimental implementation and related results of the DP-VEC baseline. |
 | `TSPO-SAC(LATPA).zip` | Experimental implementation and related results of the TSPO-SAC baseline. |
 | `OTEET(FTDOD).zip` | Experimental implementation and related results of the OTEET baseline. |
-| `Main Experiment.rar` | Experimental data and statistical results for the main performance evaluation. |
-| `Ablation Experiment.rar` | Experimental implementations and results for the ablation study. |
+| `Main Experiment.zip` | Experimental data and statistical results for the main performance evaluation. |
+| `Ablation Experiment.zip` | Experimental implementations and results for the ablation study. |
 
 ## 2. Experimental Setup
 
